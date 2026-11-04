@@ -1,0 +1,11 @@
+[project]
+name = "build-a-graphrag-pipeline-for-smart-retrieval"
+version = "0.1.0"
+description = "GraphRAG Pipeline — triple extraction → knowledge graph → multi-hop retrieval → grounded answer"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.3.12",
+    "langchain-core>=1.4.9",
+    "langchain-ollama>=1.1.0",
+    "networkx>=3.6.1",
+]
